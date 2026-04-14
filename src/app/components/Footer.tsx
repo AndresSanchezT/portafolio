@@ -57,9 +57,9 @@ export default function Footer() {
               textTransform: "uppercase",
               transition: "color .2s",
             }}
-            onMouseEnter={(e) => (e.target.style.color = "var(--rust)")}
+            onMouseEnter={(e) => (e.currentTarget.style.color = "var(--rust)")}
             onMouseLeave={(e) =>
-              (e.target.style.color = "rgba(255,255,255,.3)")
+              (e.currentTarget.style.color = "rgba(255,255,255,.3)")
             }
           >
             {label}
